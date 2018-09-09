@@ -10,4 +10,4 @@ Chrome でしか動作しません
 
 ### 診断結果
 
-[こちら] (Results)
+[[こちら](https://github.com/HRT666/assessment/wiki/Results)] (Results)
