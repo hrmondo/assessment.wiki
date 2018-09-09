@@ -7,3 +7,7 @@ Enter your name and click [診断する] button
 ### 制約事項
 
 Chrome でしか動作しません
+
+### 診断結果
+
+こちら [Results]
